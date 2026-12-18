@@ -18,7 +18,7 @@ Log_File_Error_Archiver/
 ├── error_archive.log
 ├── error_report.txt
 └── README.md
-```text 
+```
 ---
 ## How to Run
 Keep main.py and server.log in the same folder.
