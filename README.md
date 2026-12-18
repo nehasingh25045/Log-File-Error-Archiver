@@ -30,14 +30,15 @@ python main.py
 2 -- Filter entries by date.
 3 -- Monitor new log entries.
 4 -- Exit.
-For the sample server.log, use 2026-11-14 as both dates when testing option 2.
 
 ---
+For the sample server.log, use 2026-11-14 as both dates when testing option 2.
+
 
 ## Output
 
 - error_archive.log -- stores detected entries.
 - error_report.txt -- contains the summary of archived entries.
-The sample log contains 5 matching entries: 2 ERROR, 1 CRITICAL, and 2 WARNING.
+- The sample log contains 5 matching entries: 2 ERROR, 1 CRITICAL, and 2 WARNING.
 ## Technologies
 Python, file handling, functions, lists, sets, dictionaries, exception handling, and date/time processing.
