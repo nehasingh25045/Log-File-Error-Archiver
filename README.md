@@ -1,22 +1,24 @@
-Log File Error Archiver
+## Log File Error Archiver
 A Python project that reads server logs, detects important messages, and saves matching entries in a separate archive file.
-Features
-Detects ERROR, CRITICAL, and WARNING entries.
-Archives matching entries in error_archive.log.
-Prevents duplicate entries.
-Filters log entries by date.
-Monitors newly added log entries.
-Generates a summary report.
-Requirements
-Python 3.x
-No external libraries required.
-Project Files
+## Features
+- Detects ERROR, CRITICAL, and WARNING entries.
+- Archives matching entries in error_archive.log.
+- Prevents duplicate entries.
+- Filters log entries by date.
+- Monitors newly added log entries.
+- Generates a summary report.
+## Requirements
+- Python 3.x
+- No external libraries required.
+## Project Files
+```text
 Log_File_Error_Archiver/
 ├── main.py
 ├── server.log
 ├── error_archive.log
 ├── error_report.txt
 └── README.md
+```text 
 ---
 ## How to Run
 Keep main.py and server.log in the same folder.
